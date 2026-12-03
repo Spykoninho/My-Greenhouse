@@ -93,7 +93,7 @@ pip install pyserial
 ![alt](./image_sensor_connection.jpg)
 
 #### Print the 3d box
-Go on website like [3denligne.fr](https://3denligne.fr/) and print the two models : 
+Go on website like [3dpascher.fr](https://3dpascher.fr/) and print the two models : 
 - The [box](./mg_boite.stl)
 - The [cover](./mg_couvercle.stl)
 
